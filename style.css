@@ -1,0 +1,151 @@
+.trusted img {
+    opacity: 0;
+    transform: scale(0.8);
+    transition: all 0.6s ease;
+}
+
+.trusted img.visible {
+    opacity: 1;
+    transform: scale(1);
+}
+
+.service-card {
+    transition: all 0.3s ease;
+    border: none;
+}
+            
+.service-card:hover {
+    transform: translateY(-5px);
+}
+
+.service-icon {
+    transition: all 0.3s ease;
+}
+
+.service-card:hover .service-icon {
+    transform: scale(1.1);
+}
+
+/* Process Accordion Styles */
+.process-accordion .accordion-item {
+    background: #F3F3F3;
+}
+
+.process-accordion .accordion-button {
+    background: transparent;
+    width: 100%;
+    padding: 1.5rem;
+}
+
+.process-accordion .accordion-button::after {
+    display: none;
+}
+
+.process-accordion .toggle-icon {
+    position: relative;
+    width: 24px;
+    height: 24px;
+}
+
+.process-accordion .plus-icon,
+.process-accordion .minus-icon {
+    position: absolute;
+    top: 0;
+    left: 0;
+    transition: opacity 0.15s ease;
+}
+
+.process-accordion .minus-icon {
+    opacity: 0;
+}
+
+/* Active state styles */
+.process-accordion .accordion-button:not(.collapsed),
+.process-accordion .accordion-collapse.show,
+.process-accordion .accordion-collapse.collapsing {
+    background-color: #B9FF66 !important;
+}
+
+.process-accordion .accordion-button:not(.collapsed) {
+    color: inherit;
+    box-shadow: none;
+}
+
+.process-accordion .accordion-button:not(.collapsed) .plus-icon {
+    opacity: 0;
+}
+
+.process-accordion .accordion-button:not(.collapsed) .minus-icon {
+    opacity: 1;
+}
+
+.process-accordion .accordion-button:focus {
+    box-shadow: none;
+}
+            
+/* Container background color */
+.process-accordion .accordion-item .rounded-4 {
+    background-color: #F3F3F3;
+    transition: background-color 0.15s ease;
+}
+            
+/* Change container background when expanded */
+.process-accordion .accordion-button:not(.collapsed) ~ .accordion-collapse,
+.process-accordion .accordion-button:not(.collapsed) {
+    background-color: #B9FF66;
+}
+            
+.process-accordion .accordion-collapse.show + .accordion-header .accordion-button,
+.process-accordion .accordion-collapse.show {
+    background-color: #B9FF66;
+}
+            
+.process-accordion .accordion-button:not(.collapsed) ~ .accordion-collapse .accordion-body {
+    background-color: #B9FF66;
+}
+            
+/* Make the container green when active */
+.process-accordion .accordion-button:not(.collapsed) ~ .accordion-collapse,
+.process-accordion .accordion-button:not(.collapsed) {
+    + .rounded-4 {
+        background-color: #B9FF66;
+    }
+}
+
+/* Footer Styles */
+footer {
+    background-color: var(--dark-bg);
+}
+
+footer h5 {
+    color: var(--primary-color);
+    font-weight: 600;
+}
+
+footer .social-links a {
+    transition: color 0.3s ease;
+}
+
+footer .social-links a:hover {
+    color: var(--primary-color) !important;
+}
+
+footer ul li a {
+    transition: color 0.3s ease;
+}
+
+footer ul li a:hover {
+    color: var(--primary-color) !important;
+}
+
+.invert-logo {
+    filter: brightness(0) invert(1);
+}
+
+footer .text-primary {
+    color: var(--primary-color) !important;
+}
+
+footer .fas {
+    width: 20px;
+}

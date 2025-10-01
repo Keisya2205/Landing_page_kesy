@@ -1,0 +1,570 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Belajar Bootstrap</title>
+        <link href="bootstrap/css/bootstrap.css" rel="stylesheet">
+        <link rel="stylesheet" href="style.css">
+        <script type="text/javascript" src="jquery.js"></script>
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+        <style>
+            @import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300..700&display=swap');
+        </style>
+    </head>
+
+    <body>
+        <!-- Navbar -->
+        <nav class="navbar navbar-expand-lg navbar-light fixed-top py-3 fw-normal">
+            <div class="container">
+                <a class="navbar-brand" href="#">
+                    <img src="assets/logo.png" alt="Positivus Logo" height="36">
+                </a>
+
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" 
+                    data-bs-target="#navbarNav" aria-controls="navbarNav" 
+                    aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <div class="collapse navbar-collapse justify-content-end fs-5" id="navbarNav">
+                    <ul class="navbar-nav gap-4 text-dark">
+                        <li class="nav-item">
+                            <a class="nav-link text-dark" href="#home">About us</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link text-dark" href="#service">Service</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link text-dark" href="#case-studies">Use Cases</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link text-dark" href="#working-process">Pricing</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link text-dark" href="#">Blog</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="btn btn-outline-dark ms-3 px-4 py-2 rounded-3 fs-5" href="#">Request a Qoute</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+
+        <!-- Hero -->
+        <section class="hero mb-4" id="home" style="padding-top: 100px;">
+            <div class="container px-lg-4 d-flex flex-lg-row flex-column align-items-center 
+               justify-content-center text-center text-lg-start gap-4">
+
+                <div class="hero-text col-lg-6 pe-lg-5">
+                    <h1 class="fw-bold display-3">Navigating the digital landscape for success</h1>
+                    <p class="mt-3 fs-6" style="max-width: 400px;">Our digital marketing agency helps businesses grow and succeed online through 
+                        a range of services including SEO, PPC, social media marketing, and content 
+                        creation.</p>
+                    <a href="#" class="btn btn-dark mt-3 px-3 py-2 rounded-3">Book a consultation</a>
+                </div>
+                <div class="hero-image col-lg-6 ps-lg-5 text-center mt-4 mt-lg-0">
+                    <img src="assets/ilustrasi.png" alt="Hero Image" class="img-fluid" height="515" width="600.46">
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Trusted by -->
+        <section class="trusted py-3 mt-4 bg-light">
+            <div class="container">
+                <div class="row g-4 justify-content-center align-items-center">
+                    <div class="col-4 col-md-2 d-flex align-items-center justify-content-center">
+                        <img src="assets/amazon.png" class="img-fluid" alt="Amazon">
+                    </div>
+                    <div class="col-4 col-md-2 d-flex align-items-center justify-content-center">
+                        <img src="assets/dribbble.png" class="img-fluid" alt="Dribbble">
+                    </div>
+                    <div class="col-4 col-md-2 d-flex align-items-center justify-content-center">
+                        <img src="assets/hubspot.png" class="img-fluid" alt="Hubspot">
+                    </div>
+                    <div class="col-4 col-md-2 d-flex align-items-center justify-content-center">
+                        <img src="assets/notion.png" class="img-fluid" alt="Notion">
+                    </div>
+                    <div class="col-4 col-md-2 d-flex align-items-center justify-content-center">
+                        <img src="assets/netflix.png" class="img-fluid" alt="Netflix">
+                    </div>
+                    <div class="col-4 col-md-2 d-flex align-items-center justify-content-center">
+                        <img src="assets/zoom.png" class="img-fluid" alt="Zoom">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services -->
+        <section class="services mb-4" id="service" style="padding-top: 100px;">
+            <div class="container">
+                <div class="row mb-4">
+                    <div class="col-lg-6">
+                        <h2 class="h1 mb-2">Services</h2>
+                        <p class="text-muted">At our digital marketing agency, we offer a range of services to help businesses grow and succeed online. These services include:</p>
+                    </div>
+                </div>
+                <div class="row g-4">
+                    <!-- Search Engine Optimization -->
+                    <div class="col-md-6">
+                        <div class="service-card rounded-4 p-4 h-100" style="background-color: #F3F3F3;">
+                            <div class="d-flex justify-content-between align-items-center mb-4">
+                                <div>
+                                    <h3 class="h5 mb-0">Search engine optimization</h3>
+                                </div>
+                                <div class="d-flex align-items-center">
+                                    <img src="assets/Illustration 1.png" alt="SEO" class="service-icon" style="width: 150px;">
+                                </div>
+                            </div>
+                            <a href="#" class="stretched-link d-flex align-items-center text-dark text-decoration-none">
+                                Learn more 
+                                <i class="fas fa-arrow-right ms-2"></i>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Pay-per-click -->
+                    <div class="col-md-6">
+                        <div class="service-card rounded-4 p-4 h-100" style="background-color: #B9FF66;">
+                            <div class="d-flex justify-content-between align-items-center mb-4">
+                                <div>
+                                    <h3 class="h5 mb-0">Pay-per-click advertising</h3>
+                                </div>
+                                <div class="d-flex align-items-center">
+                                    <img src="assets/Illustration 2.png" alt="PPC" class="service-icon" style="width: 150px;">
+                                </div>
+                            </div>
+                            <a href="#" class="stretched-link d-flex align-items-center text-dark text-decoration-none">
+                                Learn more 
+                                <i class="fas fa-arrow-right ms-2"></i>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Social Media Marketing -->
+                    <div class="col-md-6">
+                        <div class="service-card rounded-4 p-4 h-100" style="background-color: #191A23; color: white;">
+                            <div class="d-flex justify-content-between align-items-center mb-4">
+                                <div>
+                                    <h3 class="h5 mb-0">Social Media Marketing</h3>
+                                </div>
+                                <div class="d-flex align-items-center">
+                                    <img src="assets/Illustration 3.png" alt="Social Media" class="service-icon" style="width: 150px;">
+                                </div>
+                            </div>
+                            <a href="#" class="stretched-link d-flex align-items-center text-white text-decoration-none">
+                                Learn more 
+                                <i class="fas fa-arrow-right ms-2"></i>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Email Marketing -->
+                    <div class="col-md-6">
+                        <div class="service-card rounded-4 p-4 h-100" style="background-color: #F3F3F3;">
+                            <div class="d-flex justify-content-between align-items-center mb-4">
+                                <div>
+                                    <h3 class="h5 mb-0">Email Marketing</h3>
+                                </div>
+                                <div class="d-flex align-items-center">
+                                    <img src="assets/Illustration 6.png" alt="Email" class="service-icon" style="width: 150px;">
+                                </div>
+                            </div>
+                            <a href="#" class="stretched-link d-flex align-items-center text-dark text-decoration-none">
+                                Learn more 
+                                <i class="fas fa-arrow-right ms-2"></i>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Content Creation -->
+                    <div class="col-md-6">
+                        <div class="service-card rounded-4 p-4 h-100" style="background-color: #B9FF66;">
+                            <div class="d-flex justify-content-between align-items-center mb-4">
+                                <div>
+                                    <h3 class="h5 mb-0">Content Creation</h3>
+                                </div>
+                                <div class="d-flex align-items-center">
+                                    <img src="assets/Illustration 4.png" alt="Content" class="service-icon" style="width: 150px;">
+                                </div>
+                            </div>
+                            <a href="#" class="stretched-link d-flex align-items-center text-dark text-decoration-none">
+                                Learn more 
+                                <i class="fas fa-arrow-right ms-2"></i>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Analytics and Tracking -->
+                    <div class="col-md-6">
+                        <div class="service-card rounded-4 p-4 h-100" style="background-color: #191A23; color: white;">
+                            <div class="d-flex justify-content-between align-items-center mb-4">
+                                <div>
+                                    <h3 class="h5 mb-0">Analytics and Tracking</h3>
+                                </div>
+                                <div class="d-flex align-items-center">
+                                    <img src="assets/Illustration 5.png" alt="Analytics" class="service-icon" style="width: 150px;">
+                                </div>
+                            </div>
+                            <a href="#" class="stretched-link d-flex align-items-center text-white text-decoration-none">
+                                Learn more 
+                                <i class="fas fa-arrow-right ms-2"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Case Studies -->
+        <section class="case-studies mb-4" id="case-studies" style="padding-top: 100px;">
+            <div class="container">
+                <div class="row mb-4">
+                    <div class="col-lg-6">
+                        <h2 class="h1 mb-2">Case Studies</h2>
+                        <p class="text-muted">Explore Real-Life Examples of Our Proven Digital Marketing Success through Our Case Studies</p>
+                    </div>
+                </div>
+
+                <div class="case-studies-container p-5 rounded-4" style="background-color: #191A23;">
+                    <div class="row">
+                        <div class="col-md-4 pe-4 border-end border-secondary">
+                            <p class="text-white mb-4">For a local restaurant, we implemented a targeted PPC campaign that resulted in a 50% increase in website traffic and a 25% increase in sales.</p>
+                            <a href="#" class="text-decoration-none d-inline-flex align-items-center" style="color: #B9FF66;">
+                                Learn more 
+                                <i class="fas fa-arrow-right ms-2"></i>
+                            </a>
+                        </div>
+                        <div class="col-md-4 px-4 border-end border-secondary">
+                            <p class="text-white mb-4">For a B2B software company, we developed an SEO strategy that resulted in a first page ranking for key keywords and a 200% increase in organic traffic.</p>
+                            <a href="#" class="text-decoration-none d-inline-flex align-items-center" style="color: #B9FF66;">
+                                Learn more 
+                                <i class="fas fa-arrow-right ms-2"></i>
+                            </a>
+                        </div>
+                        <div class="col-md-4 ps-4">
+                            <p class="text-white mb-4">For a national retail chain, we created a social media marketing campaign that increased followers by 25% and generated a 20% increase in online sales.</p>
+                            <a href="#" class="text-decoration-none d-inline-flex align-items-center" style="color: #B9FF66;">
+                                Learn more 
+                                <i class="fas fa-arrow-right ms-2"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Working Process -->
+        <section class="working-process" id="working-process" style="padding-top: 100px;">
+            <div class="container">
+                <div class="row mb-4">
+                    <div class="col-lg-6">
+                        <h2 class="h1 mb-2">Our Working Process</h2>
+                        <p class="text-muted">Step-by-Step Guide to Achieving Your Business Goals</p>
+                    </div>
+                </div>
+
+                <div class="accordion process-accordion" id="processAccordion">
+                    <!-- Step 1 -->
+                    <div class="process-item mb-3">
+                        <div class="rounded-4 overflow-hidden">
+                            <div class="accordion-item border-0">
+                                <h3 class="accordion-header">
+                                    <button class="accordion-button p-4 collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#process1">
+                                        <div class="d-flex align-items-center w-100">
+                                            <div class="d-flex align-items-center flex-grow-1">
+                                                <span class="h5 mb-0 me-3">01</span>
+                                                <span class="h5 mb-0">Consultation</span>
+                                            </div>
+                                            <div class="toggle-icon">
+                                                <svg class="plus-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                                    <path d="M12 8V16M8 12H16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                                                </svg>
+                                                <svg class="minus-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                                    <path d="M8 12H16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                                                </svg>
+                                            </div>
+                                        </div>
+                                    </button>
+                                </h3>
+                                <div id="process1" class="accordion-collapse collapse" data-bs-parent="#processAccordion">
+                                    <div class="accordion-body p-4 pt-0">
+                                        During the initial consultation, we will discuss your business goals and objectives, target audience, and current marketing efforts. This will allow us to understand your needs and tailor our services to best fit your requirements.
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Step 2 -->
+                    <div class="process-item mb-3">
+                        <div class="rounded-4 overflow-hidden">
+                            <div class="accordion-item border-0">
+                                <h3 class="accordion-header">
+                                    <button class="accordion-button p-4 collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#process2">
+                                        <div class="d-flex align-items-center w-100">
+                                            <div class="d-flex align-items-center flex-grow-1">
+                                                <span class="h5 mb-0 me-3">02</span>
+                                                <span class="h5 mb-0">Research and Strategy Development</span>
+                                            </div>
+                                            <div class="toggle-icon">
+                                                <svg class="plus-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                                    <path d="M12 8V16M8 12H16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                                                </svg>
+                                                <svg class="minus-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                                    <path d="M8 12H16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                                                </svg>
+                                            </div>
+                                        </div>
+                                    </button>
+                                </h3>
+                                <div id="process2" class="accordion-collapse collapse" data-bs-parent="#processAccordion">
+                                    <div class="accordion-body p-4 pt-0">
+                                        We conduct thorough research and develop a comprehensive strategy tailored to your specific needs and goals.
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Step 3 -->
+                    <div class="process-item mb-3">
+                        <div class="rounded-4 overflow-hidden">
+                            <div class="accordion-item border-0">
+                                <h3 class="accordion-header">
+                                    <button class="accordion-button p-4 collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#process3">
+                                        <div class="d-flex align-items-center w-100">
+                                            <div class="d-flex align-items-center flex-grow-1">
+                                                <span class="h5 mb-0 me-3">03</span>
+                                                <span class="h5 mb-0">Implementation</span>
+                                            </div>
+                                            <div class="toggle-icon">
+                                                <svg class="plus-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                                    <path d="M12 8V16M8 12H16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                                                </svg>
+                                                <svg class="minus-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                                    <path d="M8 12H16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                                                </svg>
+                                            </div>
+                                        </div>
+                                    </button>
+                                </h3>
+                                <div id="process3" class="accordion-collapse collapse" data-bs-parent="#processAccordion">
+                                    <div class="accordion-body p-4 pt-0">
+                                        We put your customized strategy into action, implementing all planned marketing initiatives.
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Step 4 -->
+                    <div class="process-item mb-3">
+                        <div class="rounded-4 overflow-hidden">
+                            <div class="accordion-item border-0">
+                                <h3 class="accordion-header">
+                                    <button class="accordion-button p-4 collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#process4">
+                                        <div class="d-flex align-items-center w-100">
+                                            <div class="d-flex align-items-center flex-grow-1">
+                                                <span class="h5 mb-0 me-3">04</span>
+                                                <span class="h5 mb-0">Monitoring and Optimization</span>
+                                            </div>
+                                            <div class="toggle-icon">
+                                                <svg class="plus-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                                    <path d="M12 8V16M8 12H16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                                                </svg>
+                                                <svg class="minus-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                                    <path d="M8 12H16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                                                </svg>
+                                            </div>
+                                        </div>
+                                    </button>
+                                </h3>
+                                <div id="process4" class="accordion-collapse collapse" data-bs-parent="#processAccordion">
+                                    <div class="accordion-body p-4 pt-0">
+                                        We continuously monitor performance and optimize campaigns for maximum effectiveness.
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Step 5 -->
+                    <div class="process-item mb-3">
+                        <div class="rounded-4 overflow-hidden">
+                            <div class="accordion-item border-0">
+                                <h3 class="accordion-header">
+                                    <button class="accordion-button p-4 collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#process5">
+                                        <div class="d-flex align-items-center w-100">
+                                            <div class="d-flex align-items-center flex-grow-1">
+                                                <span class="h5 mb-0 me-3">05</span>
+                                                <span class="h5 mb-0">Reporting and Communication</span>
+                                            </div>
+                                            <div class="toggle-icon">
+                                                <svg class="plus-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                                    <path d="M12 8V16M8 12H16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                                                </svg>
+                                                <svg class="minus-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                                    <path d="M8 12H16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                                                </svg>
+                                            </div>
+                                        </div>
+                                    </button>
+                                </h3>
+                                <div id="process5" class="accordion-collapse collapse" data-bs-parent="#processAccordion">
+                                    <div class="accordion-body p-4 pt-0">
+                                        Regular reports and updates keep you informed about progress and results.
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Step 6 -->
+                    <div class="process-item mb-3">
+                        <div class="rounded-4 overflow-hidden">
+                            <div class="accordion-item border-0">
+                                <h3 class="accordion-header">
+                                    <button class="accordion-button p-4 collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#process6">
+                                        <div class="d-flex align-items-center w-100">
+                                            <div class="d-flex align-items-center flex-grow-1">
+                                                <span class="h5 mb-0 me-3">06</span>
+                                                <span class="h5 mb-0">Continual Improvement</span>
+                                            </div>
+                                            <div class="toggle-icon">
+                                                <svg class="plus-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                                    <path d="M12 8V16M8 12H16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                                                </svg>
+                                                <svg class="minus-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                                    <path d="M8 12H16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                                                </svg>
+                                            </div>
+                                        </div>
+                                    </button>
+                                </h3>
+                                <div id="process6" class="accordion-collapse collapse" data-bs-parent="#processAccordion">
+                                    <div class="accordion-body p-4 pt-0">
+                                        We continuously refine and improve our approach based on data and feedback.
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="bg-dark text-light py-5">
+            <div class="container">
+                <div class="row g-4">
+                    <!-- Logo and Social Links -->
+                    <div class="col-lg-4 mb-4 mb-lg-0">
+                        <img src="assets/logo.png" alt="Positivus Logo" height="36" class="mb-4 invert-logo">
+                        <div class="social-links d-flex gap-3 mb-4">
+                            <a href="#" class="text-light fs-5">
+                                <i class="fab fa-facebook"></i>
+                            </a>
+                            <a href="#" class="text-light fs-5">
+                                <i class="fab fa-twitter"></i>
+                            </a>
+                            <a href="#" class="text-light fs-5">
+                                <i class="fab fa-linkedin"></i>
+                            </a>
+                            <a href="#" class="text-light fs-5">
+                                <i class="fab fa-instagram"></i>
+                            </a>
+                        </div>
+                        <p class="text-light-50 mb-0">© 2025 Positivus. All Rights Reserved.</p>
+                    </div>
+
+                    <!-- Quick Links -->
+                    <div class="col-6 col-md-4 col-lg-2">
+                        <h5 class="mb-4">Quick Links</h5>
+                        <ul class="list-unstyled">
+                            <li class="mb-2"><a href="#home" class="text-light text-decoration-none">Home</a></li>
+                            <li class="mb-2"><a href="#service" class="text-light text-decoration-none">About Us</a></li>
+                            <li class="mb-2"><a href="#case-studies" class="text-light text-decoration-none">Services</a></li>
+                            <li class="mb-2"><a href="#working-process" class="text-light text-decoration-none">Case Studies</a></li>
+                            <li class="mb-2"><a href="#" class="text-light text-decoration-none">Blog</a></li>
+                        </ul>
+                    </div>
+
+                    <!-- Services -->
+                    <div class="col-6 col-md-4 col-lg-2">
+                        <h5 class="mb-4">Services</h5>
+                        <ul class="list-unstyled">
+                            <li class="mb-2"><a href="#" class="text-light text-decoration-none">SEO</a></li>
+                            <li class="mb-2"><a href="#" class="text-light text-decoration-none">PPC Ads</a></li>
+                            <li class="mb-2"><a href="#" class="text-light text-decoration-none">Social Media</a></li>
+                            <li class="mb-2"><a href="#" class="text-light text-decoration-none">Email Marketing</a></li>
+                            <li class="mb-2"><a href="#" class="text-light text-decoration-none">Content Creation</a></li>
+                        </ul>
+                    </div>
+
+                    <!-- Contact Info -->
+                    <div class="col-md-4 col-lg-4">
+                        <h5 class="mb-4">Contact Us</h5>
+                        <ul class="list-unstyled">
+                            <li class="mb-3">
+                                <div class="d-flex align-items-center">
+                                    <i class="fas fa-envelope me-2 text-primary"></i>
+                                    <a href="mailto:hello@positivus.com" class="text-light text-decoration-none">hello@positivus.com</a>
+                                </div>
+                            </li>
+                            <li class="mb-3">
+                                <div class="d-flex align-items-center">
+                                    <i class="fas fa-phone me-2 text-primary"></i>
+                                    <a href="tel:+1234567890" class="text-light text-decoration-none">+1 (234) 567-890</a>
+                                </div>
+                            </li>
+                            <li class="mb-3">
+                                <div class="d-flex align-items-start">
+                                    <i class="fas fa-map-marker-alt me-2 text-primary mt-1"></i>
+                                    <p class="mb-0">123 Business Avenue<br>New York, NY 10001</p>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </footer>
+        
+        <script src="bootstrap/js/bootstrap.bundle.js"></script>
+        <script>
+            $(document).ready(function() {
+                // Navbar background change on scroll
+                $(window).scroll(function() {
+                    if ($(window).scrollTop() > 50) {
+                        $('.navbar').addClass('bg-white');
+                    } else {
+                        $('.navbar').removeClass('bg-white');
+                    }
+                });
+
+                // Animate elements on scroll
+                function animateOnScroll() {
+                    $('.trusted img, .service-card, .case-card, .process-card').each(function() {
+                        var elementTop = $(this).offset().top;
+                        var elementBottom = elementTop + $(this).outerHeight();
+                        var viewportTop = $(window).scrollTop();
+                        var viewportBottom = viewportTop + $(window).height();
+                        
+                        if (elementBottom > viewportTop && elementTop < viewportBottom) {
+                            $(this).addClass('visible');
+                        }
+                    });
+                }
+
+                animateOnScroll();
+                
+                $(window).scroll(function() {
+                    animateOnScroll();
+                });
+            });
+        </script>
+
+    </body>
+</html>
